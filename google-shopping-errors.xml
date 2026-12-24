@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Synthetic Shopify-style Google Shopping demo</title>
+    <item>
+      <g:id>SHOP-0001</g:id>
+      <g:title>Shopify sample cotton tote 1</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-1</g:link>
+      <g:image_link>https://example.com/images/tote-1.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-1-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-1-detail.jpg</g:additional_image_link>
+      <g:price>24.99</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 1</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0001</g:id>
+      <g:title>Shopify sample cotton tote 2</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-2</g:link>
+      <g:image_link>https://example.com/images/tote-2.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-2-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-2-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 2</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0003</g:id>
+      <g:title>Shopify sample cotton tote 3</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-3</g:link>
+      <g:image_link>https://example.com/images/tote-3.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-3-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-3-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>available_now</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 3</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0004</g:id>
+      <g:title>Shopify sample cotton tote 4</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-4</g:link>
+      <g:image_link>https://example.com/images/tote-4.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-4-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-4-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin></g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 4</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0005</g:id>
+      <g:title>Shopify sample cotton tote 5</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-5</g:link>
+      <g:image_link>https://example.com/images/tote-5.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-5-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-5-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 5</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0006</g:id>
+      <g:title>Shopify sample cotton tote 6</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-6</g:link>
+      <g:image_link>https://example.com/images/tote-6.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-6-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-6-detail.jpg</g:additional_image_link>
+      <g:price>24.99</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 6</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0007</g:id>
+      <g:title>Shopify sample cotton tote 7</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-7</g:link>
+      <g:image_link>https://example.com/images/tote-7.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-7-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-7-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>available_now</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 7</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0008</g:id>
+      <g:title>Shopify sample cotton tote 8</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-8</g:link>
+      <g:image_link>https://example.com/images/tote-8.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-8-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-8-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin></g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 8</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0009</g:id>
+      <g:title>Shopify sample cotton tote 9</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-9</g:link>
+      <g:image_link>https://example.com/images/tote-9.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-9-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-9-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 9</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0010</g:id>
+      <g:title>Shopify sample cotton tote 10</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-10</g:link>
+      <g:image_link>https://example.com/images/tote-10.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-10-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-10-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 10</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0011</g:id>
+      <g:title>Shopify sample cotton tote 11</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-11</g:link>
+      <g:image_link>https://example.com/images/tote-11.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-11-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-11-detail.jpg</g:additional_image_link>
+      <g:price>24.99</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 11</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0012</g:id>
+      <g:title>Shopify sample cotton tote 12</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-12</g:link>
+      <g:image_link>https://example.com/images/tote-12.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-12-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-12-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 12</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0013</g:id>
+      <g:title>Shopify sample cotton tote 13</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-13</g:link>
+      <g:image_link>https://example.com/images/tote-13.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-13-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-13-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 13</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0014</g:id>
+      <g:title>Shopify sample cotton tote 14</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-14</g:link>
+      <g:image_link>https://example.com/images/tote-14.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-14-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-14-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 14</merchant_note>
+    </item>
+    <item>
+      <g:id>SHOP-0015</g:id>
+      <g:title>Shopify sample cotton tote 15</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-15</g:link>
+      <g:image_link>https://example.com/images/tote-15.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-15-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-15-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 15</merchant_note>
+    </item>
+  </channel>
+</rss>

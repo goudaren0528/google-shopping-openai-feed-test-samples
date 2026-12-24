@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Synthetic Shopify-style Google Shopping demo</title>
+    <item>
+      <g:id>SHOP-0005</g:id>
+      <g:title>Shopify sample cotton tote 5</g:title>
+      <g:description><![CDATA[Reusable cotton tote & everyday carry. Synthetic demo product.]]></g:description>
+      <g:link>https://example.com/products/tote-5</g:link>
+      <g:image_link>https://example.com/images/tote-5.jpg</g:image_link>
+      <g:additional_image_link>https://example.com/images/tote-5-back.jpg</g:additional_image_link>
+      <g:additional_image_link>https://example.com/images/tote-5-detail.jpg</g:additional_image_link>
+      <g:price>24.99 USD</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Sample Store</g:brand>
+      <g:gtin>00012345678905</g:gtin>
+      <g:condition>new</g:condition>
+      <merchant_note>Keep unmapped column 5</merchant_note>
+    </item>
+  </channel>
+</rss>
