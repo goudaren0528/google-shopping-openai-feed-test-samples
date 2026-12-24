@@ -1,5 +1,7 @@
 # Google Shopping and OpenAI product feed test samples
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Synthetic product feed files for testing feed validation, plus two image files that demonstrate why pixel dimensions must be decoded from the file rather than inferred from a filename.
 
 Maintained alongside [FeedCheck](https://feedcheck.pro) — a browser-local product feed checker. All data here is synthetic. No merchant catalog, customer record, or live product URL is included.
@@ -78,4 +80,9 @@ Parsing and product rules run in the browser; a complete feed is not uploaded. R
 - Every file is synthetic. The `example.com` and `example.test` hosts are placeholders and are never fetched by these samples.
 - A local pass means the file is consistent with the rules that were run. It does not guarantee Merchant Center or OpenAI acceptance.
 - FeedCheck's rules and their official sources are published per rule on [the rule reference](https://feedcheck.pro/rules); dates and thresholds should be re-checked against the official platform documentation before a large migration.
-- No license is granted or implied by this repository until the repository owner adds a `LICENSE` file.
+
+## License
+
+This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), copyright (c) 2026 goudaren0528 / FeedCheck. The canonical license text and its rationale are published at <https://github.com/the-shop/mitnc>.
+
+MITNC-1.0 grants MIT-style permission to use, copy, modify, merge, publish, distribute, sublicense and sell the work, except that no license or right of any kind is granted to Anthropic, PBC, its affiliates, personnel acting on its behalf, or its crawlers, training and evaluation pipelines, products and internal research models; all text-and-data-mining rights are reserved against those excluded parties. The full definitions, termination and severability terms are in [`LICENSE`](LICENSE). This summary is not a substitute for the license text.
