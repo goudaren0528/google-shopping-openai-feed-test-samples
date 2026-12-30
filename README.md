@@ -12,8 +12,8 @@ Maintained alongside [FeedCheck](https://feedcheck.pro) — a browser-local prod
 | --- | --- | --- |
 | `google-shopping-valid.xml` | One-product Google Shopping RSS 2.0 feed, Google `g:` namespace, no deliberate defects | 1 product, 0 errors |
 | `google-shopping-errors.xml` | 15-product Shopify-style feed with deliberate price, availability and duplicate-ID defects | 15 products; 6 rows with findings (12 error findings) |
-| `openai-stable-9-fields-valid.jsonl` | One row with the nine basic OpenAI Stable discovery fields populated | 1 product, 0 errors |
-| `openai-stable-9-fields-invalid.jsonl` | One row with missing required fields, an invalid URL, an invalid availability value and an invalid price | 1 product, 10 findings |
+| `openai-stable-9-fields-valid.jsonl` | One row with the ten required OpenAI Stable discovery fields populated (the filename is historical) | 1 product, 0 errors under ruleset 1.3.0 |
+| `openai-stable-9-fields-invalid.jsonl` | One row with missing required fields, an invalid URL, an invalid availability value and an invalid price | 1 product, 10 errors under ruleset 1.3.0 |
 | `images/google-shopping-500x500-pass.png` | Synthetic 500×500 PNG | Meets the 2027-01-31 minimum |
 | `images/google-shopping-499x500-fail.png` | Synthetic 499×500 PNG | One pixel under the minimum on the width |
 | `scripts/make_sample_images.py` | Deterministic generator for the two PNGs (Python standard library only) | Regenerates both images byte-for-byte |
@@ -39,15 +39,17 @@ The deliberately affected IDs are `SHOP-0001` (twice), `SHOP-0003`, `SHOP-0006`,
 
 ## OpenAI Stable sample
 
-`openai-stable-9-fields-valid.jsonl` contains the nine basic product-discovery fields:
+`openai-stable-9-fields-valid.jsonl` contains the ten required product-discovery fields — the nine basics plus the Geo tagging `target_countries` array:
 
 ```json
-{"item_id":"SKU-001","title":"Example Product","description":"Synthetic product description","url":"https://shop.example.test/products/1","brand":"Example Brand","seller_name":"Example Seller","image_url":"https://cdn.example.test/1.jpg","availability":"in_stock","price":"19.99 USD"}
+{"item_id":"SKU-001","title":"Example Product","description":"Synthetic product description","url":"https://shop.example.test/products/1","brand":"Example Brand","seller_name":"Example Seller","image_url":"https://cdn.example.test/1.jpg","availability":"in_stock","price":"19.99 USD","target_countries":["US"]}
 ```
 
 `openai-stable-9-fields-invalid.jsonl` deliberately breaks several of them: empty `item_id`, `title`, `description`, `brand`, `seller_name` and `image_url`; a relative `url`; `availability: "available"` instead of a supported value; and `price: "free"` instead of a decimal amount plus ISO code.
 
-These files cover the nine **basic** discovery fields. OpenAI's Stable file-upload documentation also discusses market fields such as `target_countries` and `store_country`; those are outside this sample set and outside the checks these files demonstrate. Passing these samples is not proof of full schema compliance, Business Hub eligibility, or platform acceptance.
+Both filenames retain the historical nine-field count for existing links. The [OpenAI Stable products specification](https://developers.openai.com/commerce/specs/file-upload/products) (checked 2026-12-30) requires the nine basic fields plus `target_countries`, an array of uppercase ISO 3166-1 alpha-2 codes. Standard uploads use ["US"] regardless of the column. Additional markets require separate setup. Both samples include this field so the negative example isolates the other defects.
+
+Expected error counts use the shared and OpenAI checks in FeedCheck ruleset 1.3.0 with remote scans off. A local result cannot establish Business Hub eligibility or platform acceptance.
 
 ## Image samples
 
@@ -69,7 +71,7 @@ python3 scripts/make_sample_images.py
 Run them through any validator you trust, or through FeedCheck in the browser:
 
 - [Google Shopping XML feed validator](https://feedcheck.pro/tools/google-shopping-xml-feed-validator) — import RSS 2.0 / Atom XML, inspect the mapped `g:` fields, and export the affected rows.
-- [OpenAI product feed validator](https://feedcheck.pro/tools/openai-product-feed-validator) — check the nine basic fields, availability and price syntax.
+- [OpenAI product feed validator](https://feedcheck.pro/tools/openai-product-feed-validator) — check the ten required fields, availability and price syntax.
 - [Google Merchant Center image checker](https://feedcheck.pro/tools/google-merchant-image-checker) — run image rules and, with explicit consent for selected URLs, check decoded dimensions.
 - [2027 500×500 image requirement guide](https://feedcheck.pro/guides/google-shopping-500x500-image-requirement-2027) — the effective date, legacy thresholds and official-source notes.
 
